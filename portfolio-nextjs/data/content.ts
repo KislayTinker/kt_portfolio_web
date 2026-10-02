@@ -56,7 +56,7 @@ export interface RadarPoint {
 }
 
 /* -------------------------------------------------------------------------
-   CONFIG — GitHub is real. LinkedIn + email are placeholders until set.
+   CONFIG — all links are real.
    ------------------------------------------------------------------------- */
 export const SITE = {
   name: "Kislay Tinker",
@@ -64,8 +64,10 @@ export const SITE = {
   location: "Jaipur, India",
   github: "https://github.com/KislayTinker",
   githubHandle: "@KislayTinker",
-  linkedin: "https://www.linkedin.com/in/your-handle", // TODO: your LinkedIn URL
-  email: "your.email@example.com", // TODO: your email
+  linkedin: "https://www.linkedin.com/in/kislaytinker",
+  email: "kislaytinker@gmail.com",
+  resume: "/resume.pdf", // served from public/ — drop your resume.pdf there
+  photo: "/profile.jpg", // served from public/ — drop your profile.jpg there (falls back to "KT" monogram if missing)
 } as const;
 
 export const CAT_COLOR: Record<Category, string> = {

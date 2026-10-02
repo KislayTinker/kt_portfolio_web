@@ -1,3 +1,5 @@
+import ProfilePhoto from "./ProfilePhoto";
+
 export default function About() {
   return (
     <section className="section" id="about">
@@ -36,37 +38,40 @@ export default function About() {
               </span>
             </div>
           </div>
-          <div className="metrics reveal" data-d="2" aria-label="Key metrics">
-            <div className="metric">
-              <div className="n">
-                <span data-count="9.51" data-dec="2">
-                  0
-                </span>
+          <div className="about__side reveal" data-d="2">
+            <ProfilePhoto />
+            <div className="metrics" aria-label="Key metrics">
+              <div className="metric">
+                <div className="n">
+                  <span data-count="9.51" data-dec="2">
+                    0
+                  </span>
+                </div>
+                <div className="l">CGPA / 10</div>
+                <div className="sub">B.Tech IT</div>
               </div>
-              <div className="l">CGPA / 10</div>
-              <div className="sub">B.Tech IT</div>
-            </div>
-            <div className="metric">
-              <div className="n">
-                <span data-count="460">0</span>
-                <span className="suffix">+</span>
+              <div className="metric">
+                <div className="n">
+                  <span data-count="460">0</span>
+                  <span className="suffix">+</span>
+                </div>
+                <div className="l">LeetCode solved</div>
+                <div className="sub">incl. SQL</div>
               </div>
-              <div className="l">LeetCode solved</div>
-              <div className="sub">incl. SQL</div>
-            </div>
-            <div className="metric">
-              <div className="n">
-                <span data-count="7">0</span>
+              <div className="metric">
+                <div className="n">
+                  <span data-count="8">0</span>
+                </div>
+                <div className="l">Featured projects</div>
+                <div className="sub">ML · DA · AI</div>
               </div>
-              <div className="l">Featured projects</div>
-              <div className="sub">ML · DA · AI</div>
-            </div>
-            <div className="metric">
-              <div className="n">
-                <span data-count="5">0</span>
+              <div className="metric">
+                <div className="n">
+                  <span data-count="5">0</span>
+                </div>
+                <div className="l">Core domains</div>
+                <div className="sub">DS · ML · AI · DA · BI</div>
               </div>
-              <div className="l">Core domains</div>
-              <div className="sub">DS · ML · AI · DA · BI</div>
             </div>
           </div>
         </div>
