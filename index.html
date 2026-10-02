@@ -497,6 +497,18 @@ input[type=range]::-moz-range-thumb{ width:16px; height:16px; border-radius:50%;
 .gpa-ring .val{ position:absolute; inset:0; display:grid; place-content:center; text-align:center; }
 .gpa-ring .val b{ font-family:var(--ff-display); font-size:1.9rem; font-weight:600; }
 .gpa-ring .val small{ font-family:var(--ff-mono); font-size:.62rem; letter-spacing:.12em; text-transform:uppercase; color:var(--text-dim); display:block; margin-top:2px; }
+.certs{ margin-top:24px; }
+.certs__title{ font-family:var(--ff-mono); font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--text-dim); margin-bottom:16px; display:flex; align-items:center; gap:.7em; }
+.certs__title::before{ content:""; width:7px; height:7px; border-radius:2px; background:var(--grad); flex:none; }
+.certs__grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+.cert{ display:flex; align-items:flex-start; gap:14px; border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; background:var(--surface); transition:border-color .4s, transform .4s var(--ease-out); }
+.cert:hover{ border-color:var(--line-strong); transform:translateY(-3px); }
+.cert__badge{ width:38px; height:38px; border-radius:10px; display:grid; place-items:center; background:var(--grad-soft); border:1px solid var(--line-strong); color:var(--blue); flex:none; }
+.cert__badge svg{ width:19px; height:19px; }
+.cert__name{ font-family:var(--ff-display); font-weight:600; font-size:.98rem; line-height:1.3; color:var(--text); }
+.cert__org{ font-family:var(--ff-mono); font-size:.78rem; color:var(--text-muted); margin-top:5px; }
+.cert__year{ color:var(--text-dim); }
+.cert__year::before{ content:"·"; margin:0 .45em; color:var(--text-dim); }
 
 /* ---------- github ---------- */
 .gh{ border:1px solid var(--line); border-radius:var(--radius-lg); background:var(--surface); padding:clamp(26px,4vw,42px); }
@@ -576,6 +588,7 @@ input[type=range]::-moz-range-thumb{ width:16px; height:16px; border-radius:50%;
   .nav__toggle{ display:flex; }
   .skills__grid{ grid-template-columns:1fr; }
   .metrics{ grid-template-columns:1fr 1fr; }
+  .certs__grid{ grid-template-columns:1fr; }
   .gh__repos{ grid-template-columns:1fr; }
   .cs__block{ grid-template-columns:1fr; gap:6px; }
   .hero__stats{ gap:20px 28px; }
@@ -867,6 +880,39 @@ input[type=range]::-moz-range-thumb{ width:16px; height:16px; border-radius:50%;
               <defs><linearGradient id="gpaG" x1="0" y1="0" x2="150" y2="150"><stop stop-color="#5B8CFF"/><stop offset="1" stop-color="#B18CFF"/></linearGradient></defs>
             </svg>
             <div class="val"><b><span data-count="9.51" data-dec="2">0</span></b><small>CGPA / 10</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="certs reveal" data-d="2">
+        <h3 class="certs__title">Certifications</h3>
+        <div class="certs__grid">
+          <div class="cert">
+            <span class="cert__badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <div class="cert__body">
+              <div class="cert__name">Advanced Learning Algorithms</div>
+              <div class="cert__org">DeepLearning.AI · Stanford<span class="cert__year">2026</span></div>
+            </div>
+          </div>
+          <div class="cert">
+            <span class="cert__badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <div class="cert__body">
+              <div class="cert__name">Supervised ML: Regression &amp; Classification</div>
+              <div class="cert__org">DeepLearning.AI · Stanford<span class="cert__year">2026</span></div>
+            </div>
+          </div>
+          <div class="cert">
+            <span class="cert__badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <div class="cert__body">
+              <div class="cert__name">Vertex AI &amp; Prompt Design</div>
+              <div class="cert__org">Google Cloud<span class="cert__year">2026</span></div>
+            </div>
+          </div>
+          <div class="cert">
+            <span class="cert__badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <div class="cert__body">
+              <div class="cert__name">Python Developer</div>
+              <div class="cert__org">freeCodeCamp<span class="cert__year">2026</span></div>
+            </div>
           </div>
         </div>
       </div>

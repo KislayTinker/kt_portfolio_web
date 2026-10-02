@@ -376,6 +376,25 @@ export const PROBLEM_TOPICS = [
   "Greedy",
 ];
 
+export interface Certification {
+  name: string;
+  org: string;
+  year: string;
+}
+
+/* Real certifications (source: user's résumé). No credential links were provided,
+   so none are added — do not invent them. See the no-fabrication rule. */
+export const CERTS: Certification[] = [
+  { name: "Advanced Learning Algorithms", org: "DeepLearning.AI · Stanford", year: "2026" },
+  {
+    name: "Supervised ML: Regression & Classification",
+    org: "DeepLearning.AI · Stanford",
+    year: "2026",
+  },
+  { name: "Vertex AI & Prompt Design", org: "Google Cloud", year: "2026" },
+  { name: "Python Developer", org: "freeCodeCamp", year: "2026" },
+];
+
 export function projectById(id: string): Project | undefined {
   return PROJECTS.find((p) => p.id === id);
 }

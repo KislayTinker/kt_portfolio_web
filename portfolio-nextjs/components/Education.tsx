@@ -1,3 +1,5 @@
+import { CERTS } from "@/data/content";
+
 export default function Education() {
   return (
     <section className="section" id="education">
@@ -55,6 +57,35 @@ export default function Education() {
                 <small>CGPA / 10</small>
               </div>
             </div>
+          </div>
+        </div>
+        <div className="certs reveal" data-d="2">
+          <h3 className="certs__title">Certifications</h3>
+          <div className="certs__grid">
+            {CERTS.map((c) => (
+              <div className="cert" key={c.name}>
+                <span className="cert__badge" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                </span>
+                <div className="cert__body">
+                  <div className="cert__name">{c.name}</div>
+                  <div className="cert__org">
+                    {c.org}
+                    <span className="cert__year">{c.year}</span>
+                  </div>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>

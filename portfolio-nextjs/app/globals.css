@@ -1667,6 +1667,83 @@ input[type="range"]::-moz-range-thumb {
   display: block;
   margin-top: 2px;
 }
+.certs {
+  margin-top: 24px;
+}
+.certs__title {
+  font-family: var(--ff-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+}
+.certs__title::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--grad);
+  flex: none;
+}
+.certs__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.cert {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  background: var(--surface);
+  transition: border-color 0.4s, transform 0.4s var(--ease-out);
+}
+.cert:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-3px);
+}
+.cert__badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--grad-soft);
+  border: 1px solid var(--line-strong);
+  color: var(--blue);
+  flex: none;
+}
+.cert__badge svg {
+  width: 19px;
+  height: 19px;
+}
+.cert__name {
+  font-family: var(--ff-display);
+  font-weight: 600;
+  font-size: 0.98rem;
+  line-height: 1.3;
+  color: var(--text);
+}
+.cert__org {
+  font-family: var(--ff-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 5px;
+}
+.cert__year {
+  color: var(--text-dim);
+}
+.cert__year::before {
+  content: "·";
+  margin: 0 0.45em;
+  color: var(--text-dim);
+}
 
 /* ---------- github ---------- */
 .gh {
@@ -2001,6 +2078,9 @@ input[type="range"]::-moz-range-thumb {
   }
   .metrics {
     grid-template-columns: 1fr 1fr;
+  }
+  .certs__grid {
+    grid-template-columns: 1fr;
   }
   .gh__repos {
     grid-template-columns: 1fr;
