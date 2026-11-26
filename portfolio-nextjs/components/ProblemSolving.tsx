@@ -11,7 +11,7 @@ export default function ProblemSolving() {
         <div className="ps__grid">
           <div className="reveal">
             <div className="ps__big">
-              <span data-count="460">0</span>
+              <span data-count="500">0</span>
               <span className="plus">+</span>
             </div>
             <div className="ps__label">LeetCode problems solved · including SQL</div>

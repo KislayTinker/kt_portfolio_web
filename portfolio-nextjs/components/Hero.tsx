@@ -60,7 +60,7 @@ export default function Hero() {
             </div>
             <div className="hero__stat">
               <div className="n">
-                <span data-count="460">0</span>+
+                <span data-count="500">0</span>+
               </div>
               <div className="l">LeetCode solved</div>
             </div>

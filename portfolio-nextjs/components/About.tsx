@@ -18,7 +18,7 @@ export default function About() {
             </p>
             <p className="reveal" data-d="3">
               As a <b>Data Analytics intern at Coderbot Robotech</b>, I work hands-on with real
-              datasets. Alongside coursework I&apos;ve solved <b>460+ problems on LeetCode</b>{" "}
+              datasets. Alongside coursework I&apos;ve solved <b>500+ problems on LeetCode</b>{" "}
               (including SQL), which keeps my fundamentals — data structures, algorithms and query
               design — sharp.
             </p>
@@ -52,7 +52,7 @@ export default function About() {
               </div>
               <div className="metric">
                 <div className="n">
-                  <span data-count="460">0</span>
+                  <span data-count="500">0</span>
                   <span className="suffix">+</span>
                 </div>
                 <div className="l">LeetCode solved</div>

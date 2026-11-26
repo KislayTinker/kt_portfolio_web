@@ -382,8 +382,7 @@ export interface Certification {
   year: string;
 }
 
-/* Real certifications (source: user's résumé). No credential links were provided,
-   so none are added — do not invent them. See the no-fabrication rule. */
+/* Certification details supplied by the user; no credential links were provided. */
 export const CERTS: Certification[] = [
   { name: "Advanced Learning Algorithms", org: "DeepLearning.AI · Stanford", year: "2026" },
   {
@@ -393,6 +392,7 @@ export const CERTS: Certification[] = [
   },
   { name: "Vertex AI & Prompt Design", org: "Google Cloud", year: "2026" },
   { name: "Python Developer", org: "freeCodeCamp", year: "2026" },
+  { name: "Data Science with Generative AI", org: "PW Skills", year: "2026" },
 ];
 
 export function projectById(id: string): Project | undefined {
